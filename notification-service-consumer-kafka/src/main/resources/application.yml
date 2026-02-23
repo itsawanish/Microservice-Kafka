@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: notification-service-consumer-kafka
+
+  config:
+    import: configserver:http://localhost:8888
+
+  profiles:
+    active: dev
