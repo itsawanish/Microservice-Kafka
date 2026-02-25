@@ -1,11 +1,21 @@
 package com.producer.order.dto;
 
+import com.producer.order.entity.OrderStatus;
+
 public class OrderRequest {
 	
 	
 	private String itemName;
 	private String itemDescrip;
 	private String quanty;
+	private OrderStatus status;
+	
+	public OrderStatus getStatus() {
+		return status;
+	}
+	public void setStatus(OrderStatus status) {
+		this.status = status;
+	}
 	public String getItemName() {
 		return itemName;
 	}

@@ -16,7 +16,7 @@ public class KafkaNotificationServiceImpl implements KafkaNotificationService {
     NotificationService notificationService;
 
     @Override
-    @KafkaListener(topics = "order-topic", groupId = "order-group")
+    @KafkaListener(topics = "new-order-topics", groupId = "new-order-groups")
     public void consumeMessage(String message) {
 
         try {
